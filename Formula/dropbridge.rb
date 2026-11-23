@@ -1,10 +1,11 @@
-# Homebrew formula. Lives in github.com/Aayushkalikote/homebrew-tap as Formula/dropbridge.rb.
+# Homebrew formula: the source of truth for Formula/dropbridge.rb in github.com/Aayushkalikote/homebrew-tap.
+# release.yml fills in url and sha256 for each release and pushes it there; edit it here, not in the tap.
 class Dropbridge < Formula
   desc "Show Android phones in macOS AirDrop and receive Quick Share on your Mac"
   homepage "https://github.com/Aayushkalikote/DropBridge"
   # Prebuilt universal binary from the GitHub release, so users need no Rust toolchain.
-  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v0.1.1/dropbridge-v0.1.1-macos-universal.tar.gz"
-  sha256 "cffb6c33c2ff20e354ddfb8384760a51f34bb9e9d184f728ab987a28edb211f3"
+  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v0.1.2/dropbridge-v0.1.2-macos-universal.tar.gz"
+  sha256 "b017956644024856bd24f7f160db7f07fb043b3d9f9aa02b4cd2c0db9989d429"
   license "GPL-3.0-only"
 
   head do
