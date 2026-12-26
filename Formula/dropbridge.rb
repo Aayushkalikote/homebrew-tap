@@ -4,8 +4,8 @@ class Dropbridge < Formula
   desc "Show Android phones in macOS AirDrop and receive Quick Share on your Mac"
   homepage "https://github.com/Aayushkalikote/DropBridge"
   # Prebuilt universal binary from the GitHub release, so users need no Rust toolchain.
-  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v0.2.0/dropbridge-v0.2.0-macos-universal.tar.gz"
-  sha256 "613ebc19486ff10d7f36c5adea82d2c20ca7dd0fff7d16717e1340e9d8a185ea"
+  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v0.2.1/dropbridge-v0.2.1-macos-universal.tar.gz"
+  sha256 "d99f8ecc7b6cb1eefdafa9307a49d37a0978002ef3e5aec0bd0988b6846e7649"
   license "GPL-3.0-only"
 
   head do
