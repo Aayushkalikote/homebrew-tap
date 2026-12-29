@@ -4,8 +4,8 @@ class Dropbridge < Formula
   desc "Show Android phones in macOS AirDrop and receive Quick Share on your Mac"
   homepage "https://github.com/Aayushkalikote/DropBridge"
   # Prebuilt universal binary from the GitHub release, so users need no Rust toolchain.
-  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v0.2.1/dropbridge-v0.2.1-macos-universal.tar.gz"
-  sha256 "d99f8ecc7b6cb1eefdafa9307a49d37a0978002ef3e5aec0bd0988b6846e7649"
+  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v1.0.0/dropbridge-v1.0.0-macos-universal.tar.gz"
+  sha256 "1e0b007091425c07b6db0fc17cd2bc26ee3f1f04031e548d8829f5fcb99309f3"
   license "GPL-3.0-only"
 
   head do
@@ -47,6 +47,9 @@ class Dropbridge < Formula
 
       On the phone: same Wi-Fi, Quick Share → Everyone. Then check with:
         dropbridge doctor
+
+      To open DropBridge from Spotlight and Launchpad, add the app once:
+        dropbridge install-app
     EOS
   end
 
