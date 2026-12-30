@@ -4,8 +4,8 @@ class Dropbridge < Formula
   desc "Show Android phones in macOS AirDrop and receive Quick Share on your Mac"
   homepage "https://github.com/Aayushkalikote/DropBridge"
   # Prebuilt universal binary from the GitHub release, so users need no Rust toolchain.
-  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v1.0.0/dropbridge-v1.0.0-macos-universal.tar.gz"
-  sha256 "1e0b007091425c07b6db0fc17cd2bc26ee3f1f04031e548d8829f5fcb99309f3"
+  url "https://github.com/Aayushkalikote/DropBridge/releases/download/v1.0.1/dropbridge-v1.0.1-macos-universal.tar.gz"
+  sha256 "750a652db9367699beb9f3e9b5eda02d8ac0074b1683b93728aa53424fb8188f"
   license "GPL-3.0-only"
 
   head do
@@ -39,7 +39,7 @@ class Dropbridge < Formula
     changes = pkgshare/"changes.txt"
     news = changes.exist? ? "🎉 What's new in DropBridge #{version}:\n#{changes.read.gsub(/^/, "  ")}\n\n" : ""
     news + <<~EOS
-      Start it now and at every login:
+      Start it now and at every login; this also adds DropBridge to your Applications folder:
         brew services start dropbridge
 
       After an upgrade, load the new version:
@@ -47,9 +47,6 @@ class Dropbridge < Formula
 
       On the phone: same Wi-Fi, Quick Share → Everyone. Then check with:
         dropbridge doctor
-
-      To open DropBridge from Spotlight and Launchpad, add the app once:
-        dropbridge install-app
     EOS
   end
 
